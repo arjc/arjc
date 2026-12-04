@@ -2,6 +2,8 @@
 
 ![ARJUN M LIJI](https://p84.cooltext.com/Rendered/Cool%20Text%20-%20ARJUN%20M%20LIJI%20520343063652955.png)
 -->
+
+![Douh noughatsjsadhk](https://i.pinimg.com/originals/f4/a0/61/f4a061fb99cdc1d452fa43769d4dde4e.gif)
 Computer Science and Enginnering Undergrad from Keralam, India.
 
 Love keeping things simple, but also have experience tinkering labyrinths...
