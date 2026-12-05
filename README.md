@@ -9,10 +9,13 @@
 -->
 Computer Science and Enginnering Undergrad from Keralam, India.
 
-Love keeping things simple, but also have experience tinkering labyrinths...
-"An idiot admires complexity, A genius admires simplicity" - Terry A Davis
+Keeping things simple, while tinkering labyrinths...
 
-PS: I can make beats on FL studio.
+"An idiot admires complexity, A genius admires simplicity" -Terry A Davis
+
+PS: You are awesome! 
+
+PPS: I can make beats on FL studio.
 <!--
 ![roach](https://media.tenor.com/XWA1LLif2RsAAAAj/cockroach.gif) ![roach](https://media.tenor.com/XWA1LLif2RsAAAAj/cockroach.gif) ![roach](https://media.tenor.com/XWA1LLif2RsAAAAj/cockroach.gif) ![roach](https://media.tenor.com/XWA1LLif2RsAAAAj/cockroach.gif)
 -->
